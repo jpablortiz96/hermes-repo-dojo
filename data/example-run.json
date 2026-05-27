@@ -1,0 +1,81 @@
+{
+  "repoName": "next.js",
+  "repoUrl": "https://github.com/vercel/next.js",
+  "repoPath": "/workspace/repos/next.js",
+  "summary": "The React Framework for the Web. Used by some of the world's largest companies, Next.js enables you to create full-stack Web applications by extending the latest React features.",
+  "mainLanguage": "TypeScript",
+  "stack": ["React", "TypeScript", "Node.js", "Webpack", "Turbopack"],
+  "entrypoints": ["packages/next/src/index.ts", "packages/next/src/server/next.ts"],
+  "commands": {
+    "install": "pnpm install",
+    "dev": "pnpm dev",
+    "test": "pnpm test",
+    "lint": "pnpm lint"
+  },
+  "architecture": [
+    {
+      "area": "Core Runtime",
+      "purpose": "Server and client runtime for Next.js apps",
+      "importantFiles": ["packages/next/src/server/next.ts", "packages/next/src/client/index.tsx"]
+    },
+    {
+      "area": "Build System",
+      "purpose": "Compilation, bundling and optimization",
+      "importantFiles": ["packages/next/src/build/index.ts", "packages/next/src/build/webpack-config.ts"]
+    }
+  ],
+  "setupTimeline": [
+    {
+      "step": "Clone repository",
+      "status": "success",
+      "details": "Repository cloned with --depth 1"
+    },
+    {
+      "step": "Install dependencies",
+      "status": "success",
+      "details": "pnpm install completed successfully"
+    },
+    {
+      "step": "Build packages",
+      "status": "warning",
+      "details": "Initial build may take 5-10 minutes"
+    }
+  ],
+  "skillPack": [
+    {
+      "skillName": "next-dev-server",
+      "description": "Start and debug the Next.js development server",
+      "trigger": "Run dev server for a Next.js app",
+      "procedure": ["pnpm install", "pnpm dev"],
+      "verification": "Open http://localhost:3000 and verify the app loads"
+    }
+  ],
+  "dojoMap": [
+    {
+      "level": 1,
+      "title": "Hello Next.js",
+      "goal": "Understand the project structure and run the dev server",
+      "tasks": ["Explore packages/next directory", "Run pnpm dev"],
+      "estimatedMinutes": 15
+    },
+    {
+      "level": 2,
+      "title": "First Contribution",
+      "goal": "Make a small docs or test contribution",
+      "tasks": ["Find a good-first-issue label", "Create a branch and open a PR"],
+      "estimatedMinutes": 45
+    }
+  ],
+  "bossFight": {
+    "title": "Fix a flaky test",
+    "description": "Identify and fix a flaky integration test in the test suite",
+    "acceptanceCriteria": ["Test passes 10 times locally", "CI passes", "Document the root cause"],
+    "filesLikelyTouched": ["test/integration/flaky-test.test.ts"]
+  },
+  "beforeAfter": {
+    "before": ["Read generic docs", "Guess commands", "Manually explore files"],
+    "after": ["Use repo-dojo skill pack", "Run verified commands", "Follow structured map"],
+    "improvementClaim": "Cut onboarding time from hours to minutes."
+  },
+  "judgeDemoMoment": "With Hermes Repo Dojo, a contributor goes from zero context to a first meaningful PR in under 60 minutes—guided by skills forged from the actual codebase."
+}

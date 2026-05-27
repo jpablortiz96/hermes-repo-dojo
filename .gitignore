@@ -1,0 +1,33 @@
+# Dependencies
+node_modules/
+
+# Next.js
+.next/
+out/
+.vercel/
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Local runtime data
+workspace/
+data/runs/
+data/debug/
+
+# Optional generated artifacts
+*.log
+
+# Keep generated skills only if you want to showcase them
+# data/generated-skills/
